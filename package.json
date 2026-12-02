@@ -1,0 +1,16 @@
+{
+  "name": "fumi-local-translate",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "esbuild frontend/main.jsx --bundle --minify --target=es2020 --outfile=static/app.js --define:process.env.NODE_ENV=\\\"production\\\""
+  },
+  "dependencies": {
+    "lucide-react": "0.468.0",
+    "react": "19.2.7",
+    "react-dom": "19.2.7"
+  },
+  "devDependencies": {
+    "esbuild": "0.27.2"
+  }
+}
